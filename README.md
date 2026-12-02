@@ -45,9 +45,17 @@ DSH 的 persona 插件允许你在 profile 里写一段 `prefix:` 作为系统�
 
 **1. 把包放进 profile**
 
+从 npm 装最省事：
+
 ```sh
-# 任选一种：从 Release 下 tgz，或直接 clone
 P="$DSH_HOME/profiles/<你的 profile>/node_modules"     # 例如 ~/.dsh/profiles/desktop/node_modules
+mkdir -p "$P" && cd "$P" && npm install dsh-persona-cards
+```
+
+不用 npm 也可以从 Release 下 tgz，或直接 clone：
+
+```sh
+P="$DSH_HOME/profiles/<你的 profile>/node_modules"
 mkdir -p "$P" && cd "$P"
 tar xzf /path/to/dsh-persona-cards-0.1.0.tgz
 mv package dsh-persona-cards
