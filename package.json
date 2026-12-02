@@ -1,7 +1,6 @@
 {
   "name": "dsh-persona-cards",
   "version": "0.1.0",
-  "private": true,
   "type": "module",
   "license": "MIT",
   "description": "Conversation-mode persona cards for DeepSeek Harness: switch the chat persona from Settings without restarting.",
@@ -38,5 +37,10 @@
         "@deepseek-ai/dsh-client-ui-settings"
       ]
     }
-  }
+  },
+  "homepage": "https://github.com/heenljy/dsh-persona-cards#readme",
+  "bugs": {
+    "url": "https://github.com/heenljy/dsh-persona-cards/issues"
+  },
+  "author": "heenljy"
 }
